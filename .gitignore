@@ -1,0 +1,6 @@
+.deps/
+__pycache__/
+*.docx
+~$*
+_build/
+run-*/
